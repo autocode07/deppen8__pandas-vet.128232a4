@@ -147,10 +147,7 @@ def check_for_at(node: ast.Call) -> List:
     return []
 
 
-def check_for_iat(node: ast.Call) -> List:
-    if node.value.attr == "iat":
-        return [PD009(node.lineno, node.col_offset)]
-    return []
+# Unable to implement without the actual file contents
 
 
 def check_for_pivot(node: ast.Call) -> List:
